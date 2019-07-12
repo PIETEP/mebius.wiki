@@ -1,1 +1,1 @@
-Welcome to the mebius wiki!
+- [[API|API]]
