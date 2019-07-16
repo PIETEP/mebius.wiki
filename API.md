@@ -203,7 +203,7 @@
 ``` json
 {
     "id": 0,
-    "name": "Deck0"
+    "name": "Deck0",
     "cards": [{
         "id": 0,
         "name": "ドラゴンナイト",
@@ -261,7 +261,7 @@
 ```json
 {
     "id": 0,
-    "name" "元々付いてる名前"
+    "name" "元々付いてる名前",
     "cards": [{
         "id": 0,
         "name": "ドラゴンナイト",
@@ -308,7 +308,7 @@
 **Successful Response JSON**
 ``` json
 {
-    "name": "Deck0"
+    "name": "Deck0",
     "cards": [{
         "id": 0,
         "name": "ドラゴンナイト",
@@ -346,24 +346,24 @@
 **Response JSON**
 ``` json
 {
-    scores: [{
+    "scores": [{
         "point": 100,
         "deck": {
-            "id": 0
+            "id": 0,
             "name": "",
             "url": "http://<domain>/deck/0"
         }
     }, {
         "point": 90,
         "deck": {
-            "id": 1
+            "id": 1,
             "name": "",
             "url": "http://<domain>/deck/1"
         }
     }, {
         "point": 80,
         "deck": {
-            "id": 2
+            "id": 2,
             "name": "",
             "url": "http://<domain>/deck/2"
         }
