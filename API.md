@@ -19,15 +19,15 @@
 ## API一覧
 - カード
     - `GET /api/v1/cards`
-    - `POST /api/v1/card`
-    - `GET /api/v1/card/{:id}`
-    - `DELETE /api/v1/card/{:id}`
+    - `POST /api/v1/cards`
+    - `GET /api/v1/cards/{:id}`
+    - `DELETE /api/v1/cards/{:id}`
 - デッキ
     - `GET /api/v1/decks`
-    - `POST /api/v1/deck`
-    - `GET /api/v1/deck/{:id}`
-    - `PUT /api/v1/deck/{:id}`
-    - `DELETE /api/v1/deck/{:id}`
+    - `POST /api/v1/decks`
+    - `GET /api/v1/decks/{:id}`
+    - `PUT /api/v1/decks/{:id}`
+    - `DELETE /api/v1/decks/{:id}`
 - 検索クエリ
     - `GET /api/v1/search`
     - `GET /api/v1/suggest`
@@ -56,7 +56,7 @@
 }
 ```
 
-## `POST /api/v1/card`
+## `POST /api/v1/cards`
 **Request JSON**
 ``` json
 {
@@ -89,7 +89,7 @@
 }
 ```
 
-## `GET /api/v1/card/{:id}`
+## `GET /api/v1/cards/{:id}`
 **Query Parameter**
 
 **Response JSON**
@@ -104,7 +104,7 @@
 }
 ```
 
-## `DELETE /api/v1/card/{:id}`
+## `DELETE /api/v1/cards/{:id}`
 **Query Parameter**
 
 **Successful Response JSON**
@@ -174,7 +174,7 @@
 }
 ```
 
-## `POST /api/v1/deck`
+## `POST /api/v1/decks`
 **Request JSON**
 ```json
 {
@@ -231,7 +231,7 @@
 }
 ```
 
-## `GET /api/v1/deck/{:id}`
+## `GET /api/v1/decks/{:id}`
 **Response JSON**
 ``` json
 {
@@ -256,7 +256,7 @@
 }
 ```
 
-## `PUT /api/v1/deck/{:id}`
+## `PUT /api/v1/decks/{:id}`
 **Request JSON**
 ```json
 {
@@ -304,7 +304,7 @@
 }
 ```
 
-## `DELETE /api/v1/deck/{:id}`
+## `DELETE /api/v1/decks/{:id}`
 **Successful Response JSON**
 ``` json
 {
