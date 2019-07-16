@@ -284,7 +284,7 @@
 ``` json
 {
     "id": 0,
-    "name": "Deck0"
+    "name": "Deck0",
     "cards": [{
         "id": 0,
         "name": "ドラゴンナイト",
